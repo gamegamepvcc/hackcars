@@ -24,7 +24,7 @@ const MAX_BYTES = 4096;      // one update from the game is about 1 KB
 const MAX_PER_SECOND = 30;   // the game sends about 15
 const SALT = "e6ecb2c2bc5a7abf32401ab94d9dec9a";   // the default admin code is stored only as a slow, salted hash (PBKDF2, 100000 rounds)
 const DEFAULT_HASH = "7f60aa892952e76fb2c3dea04b517748a8d433e3ecfce2d73e6179ee1f66ea9d";
-const CAR_TOP = [350, 285, 245, 190, 155, 118, 225, 305, 200, 150, 299, 165, 250, 75, 250, 620, 130, 108];  // km/h, by car number
+const CAR_TOP = [10000, 285, 245, 190, 155, 118, 225, 305, 200, 150, 299, 165, 250, 75, 250, 620, 130, 108];  // km/h, by car number
 const MAP_IDS = new Set(["mexico", "hawaii", "australia", "alps", "sydney"]);
 const SPEED_SLACK = 1.2, SPEED_PAD = 10;     // allowed horizontal speed = top speed * 1.2 + 10 m/s (crashes, ramps and falls add a little)
 const KICK_SCORE = 12;                        // anti-cheat score that removes a player
